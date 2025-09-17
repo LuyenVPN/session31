@@ -1,0 +1,63 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "học reactjs",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRofCJRrhf9hIUWlO19h1GtVoEYEr-GZzCnIg&s",
+      "date": "17/9/2025",
+      "status": true,
+      "content": "abc"
+    },
+    {
+      "id": 2,
+      "title": "học reactjs",
+      "image": "https://kenh14cdn.com/2018/10/19/photo-1-1539960492660791551744.png",
+      "date": "17/9/2025",
+      "status": true,
+      "content": "bca"
+    },
+    {
+      "title": "edt",
+      "image": "dfdf",
+      "date": "18/9/2025",
+      "status": true,
+      "id": 3
+    },
+    {
+      "title": "ffff",
+      "image": "fff",
+      "date": "18/9/2025",
+      "status": false,
+      "id": 4
+    },
+    {
+      "title": "ffffdsfdfd",
+      "image": "ffds",
+      "date": "18/9/2025",
+      "status": true,
+      "id": 5,
+      "content": "3333"
+    },
+    {
+      "title": "fff",
+      "image": "fff",
+      "date": "18/9/2025",
+      "status": true,
+      "id": 6
+    },
+    {
+      "title": "fdhh",
+      "image": "fff",
+      "date": "18/9/2025",
+      "status": true,
+      "id": 7
+    },
+    {
+      "title": "ffddfd",
+      "image": "fff",
+      "date": "18/9/2025",
+      "status": true,
+      "id": 8
+    }
+  ]
+}
